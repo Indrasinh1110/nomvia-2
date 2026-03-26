@@ -2,6 +2,12 @@
 .DS_Store
 Thumbs.db
 
+# Firebase / Google Credentials (NEVER commit these)
+serviceAccountKey.json
+**/serviceAccountKey.json
+*.pem
+*.p12
+
 # Node.js
 node_modules/
 npm-debug.log
